@@ -1,0 +1,8 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Jack Davidson",
+  "projectTitle": "StockInfo212",
+  "description": "Research S&P 500 stocks, compare valuation multiples side by side, and save investment theses.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://stockinfo212.netlify.app/"
+}
